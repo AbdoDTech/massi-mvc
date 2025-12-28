@@ -1,0 +1,153 @@
+.uper-bar-holder {
+	min-height: 9rem;
+	background-color: $mainColor;
+	.uper-bar {
+		background-color: inherit;
+		color: #FFF;
+		padding: 1rem 0;
+		@include prefixer(transition, all .3s ease-in-out, webkit moz ms o);
+		.container {
+			margin-bottom: 0;
+			padding: 0;
+			.logo-box {
+				width: 20%;
+				align-items: center;
+				a {
+					display: block;
+					cursor: pointer;
+					.logo {
+						margin-top: .6rem;
+					}
+				}
+			}
+			.search-box {
+				width: 60%;
+				align-items: center;
+				@media #{$maxSm}{
+					display: none;
+					width: 100%;
+					position: absolute;
+					left: 0;
+					z-index: 99;
+				}
+				.inpt {
+					width: 60%;
+					margin-bottom: .4rem;
+					border-color: $partnerColor;
+					@media #{$maxSm}{
+						width: 100%;
+					}
+				}
+				.btn {
+					margin-left: -.6rem;
+					margin-bottom: .4rem;
+				}
+			}
+			.c-info-box {
+				width: 20%;
+				align-items: center;
+				.drop-down {
+					.drop-link {
+						@media #{$maxSm}{
+							display: none;
+						}
+					}
+					.drop-list {
+						right: 0;
+						z-index: 92;
+						@include prefixer(box-shadow, 0 0 .6rem 0 #444, webkit moz ms o);
+						@media #{$maxSm}{
+							display: block;
+							width: 0;
+							height: calc(100vh - 22.9rem);
+						    padding: 0;
+						    right: -10.6rem;
+						    top: 5.6rem;
+						    overflow: hidden;
+						    border: none;
+						}
+					}
+				}
+				.search {
+					display: none;
+					@media #{$maxSm}{
+						display: block;
+						i {
+							margin-bottom: -.3rem;
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+.fixed-uperbar {
+	position: fixed;
+	top: -1rem;
+	z-index: 93;
+	width: 100%;
+	padding: .2rem 0 !important;
+	@include prefixer(box-shadow, -.1rem .2rem 1rem 0 #444, webkit moz ms o);
+	@media #{$maxSm}{
+		padding: .8rem 0 !important;
+	}
+	.drop-list {
+		@media#{$maxSm}{
+			top : 4.4rem !important;
+		}
+	}
+}
+
+.nav-bar {
+	background-color: $mainColor;
+	.nav-links {
+		background-color: $darkerColor;
+		margin-bottom: 0;
+		padding: 0 1rem;
+		overflow: visible;
+		@media #{$maxSm}{
+			display: none;
+		}
+		.nrm-link {
+			padding: 1.8rem .6rem;
+			position: relative;
+			&:hover .drop-list{
+				display: block;
+			} 
+			a {
+				color: #FFF;
+				&:hover {
+					color: $partnerColor;
+				}
+			}
+			.drop-list {
+				background-color: $darkerColor;
+				top: 5.6rem;
+				left: 0;
+				z-index: 91;
+			}
+		}
+	}
+}
+
+.bottom-bar {
+	width: 100%;
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	z-index: 93;
+	padding: 2rem;
+	background-color: #fff;
+	border-top: .1rem solid $borderColor;
+	@media #{$minMd}{
+		display: none;
+	}
+	i{
+		color: $mainColor;
+		@include prefixer(transition, all .3s ease-in-out, webkit moz ms o);
+	}
+	.active i {
+		color: $partnerColor;
+	}
+}

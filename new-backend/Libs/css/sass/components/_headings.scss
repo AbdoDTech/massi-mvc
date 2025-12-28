@@ -1,0 +1,39 @@
+.main-head {
+	font-size: 5.8rem;
+    font-family: 'Texturina', serif;
+    margin: 1rem 0;
+    line-height: 1.1;
+}
+
+.row-title {
+	margin: 0;
+    font-size: 3.5rem;
+    line-height: 1.2;
+    @media #{$maxSm}{
+    	font-size: 4.5rem;
+    }
+	.title-desc {
+	    margin: 0;
+		font-size: 1.6rem;
+	    font-weight: 500;
+	    color: $clearFont;
+		@media #{$maxSm}{
+			font-size: 2.8rem;
+		}
+	}
+}
+
+.logo {
+	color: $partnerColor;
+	font-family: 'Modak', cursive;
+	margin: 0;
+    line-height: 1;
+    font-size: 6.5rem;
+    font-weight: 500;
+    position: relative;
+    i {
+    	font-size: 5.5rem;
+	    position: absolute;
+	    top: -.3rem;				    
+	}
+}

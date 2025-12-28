@@ -1,0 +1,133 @@
+.btn {
+	margin-bottom: 2rem;
+	padding: .9rem 1rem;
+	text-align: center;
+	border: .3rem solid;
+	@include prefixer(border-radius, .4rem, webkit moz ms o);
+	@include prefixer(transition, all .3s ease-in-out, webkit moz ms o);
+	cursor: pointer;
+	&:focus {
+		outline: none;
+	}
+}
+
+.btn-bk {
+	display: block;
+	width: 100%;
+}
+
+.btn-main {
+	border-color: $mainColor;
+	background-color: $mainColor;
+	color: #FFF;
+	&:hover {
+		background-color: #FFF;
+		color: $mainColor;
+	}
+}
+
+.btn-main-inv {
+	border-color: $mainColor;
+	background-color: #FFF;
+	color: $mainColor;
+	&:hover {
+		background-color: $mainColor;
+		color: #FFF;
+	}
+}
+
+.btn-dark {
+	border-color: $darkerColor;
+	background-color: $darkerColor;
+	color: #FFF;
+	&:hover {
+		background-color: #FFF;
+		color: $darkerColor;
+	}
+}
+
+.btn-dark-inv {
+	border-color: $darkerColor;
+	background-color: #FFF;
+	color: $darkerColor;
+	&:hover {
+		background-color: $darkerColor;
+		color: #FFF;
+	}
+}
+
+.btn-orange {
+	border-color: $partnerColor;
+	background-color: $partnerColor;
+	color: #FFF;
+	&:hover {
+		background-color: #FFF;
+		color: $partnerColor;
+	}
+}
+
+.btn-orange-inv {
+	border-color: $partnerColor;
+	background-color: #FFF;
+	color: $partnerColor;
+	&:hover {
+		background-color: $partnerColor;
+		color: #FFF;
+	}
+}
+
+.btn-red {
+	border-color: $redColor;
+	background-color: $redColor;
+	color: #FFF;
+	&:hover {
+		background-color: #FFF;
+		color: $redColor;
+	}
+}
+
+.btn-red-inv {
+	border-color: $redColor;
+	background-color: #FFF;
+	color: $redColor;
+	&:hover {
+		background-color: $redColor;
+		color: #FFF;
+	}
+}
+
+.toggler {
+	cursor: pointer;
+    display: none;
+    position: absolute;
+    top: .4rem;
+    right: 0;
+    border: none;
+    background-color: #f6f6f6;
+    @media #{$maxXs}{
+    	display: block;
+    }
+	i {
+		color: $mainColor;
+	}
+}
+
+.scroll-up {
+	display: none;
+	position: fixed;
+    bottom: 15rem;
+    right: 1rem;
+    width: 3.5rem;
+    padding: .5rem;
+	background-color: $partnerColor;
+	color: $mainColor;
+	opacity: 0.7;
+	cursor: pointer;
+	z-index: 91;
+	@include prefixer(transition, all .3s ease-in-out, webkit moz ms o);
+	&:hover {
+		background-color: $darkerColor;
+		color: $partnerColor;
+		opacity: 1;
+	}
+}

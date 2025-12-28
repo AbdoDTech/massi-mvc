@@ -1,0 +1,224 @@
+/* messages page */
+.messagrie {
+	display: flex;
+	flex-direction: column;
+}
+
+.messagrie .messagrie-head {
+	display: flex;
+	width: 100%;
+	border-top: .1rem solid #DDD;
+	border-left: .1rem solid #DDD;
+}
+
+.messagrie-head .msg-fltr {
+	width: 20%;
+    padding: .5rem 1%;
+    display: block;
+    position: relative;
+    text-align: left;
+    font-size: 1.5rem;
+    border-right: .1rem solid #DDD;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.msg-fltr i:before{
+	color: #828282;
+	padding-right: .5rem;
+}
+
+.messagrie .messagrie-body {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	border-bottom: .1rem solid #DDD;
+}
+
+.messagrie-body .msg {
+	display: flex;
+	width: 100%;
+	padding: .4rem 1rem;
+	border: .1rem solid #DDD;
+	border-bottom: unset;
+	cursor: pointer;
+}
+
+.messagrie-head .msg-fltr:hover,
+.messagrie-head .msg-fltr.active,
+.messagrie-body .msg:hover,
+.messagrie-body .done{
+	background-color: #EEE;
+}
+
+.msg .msg-info {
+	width: 90%;
+	display: flex;
+	flex-wrap: wrap;
+	overflow: hidden;
+	font-size: 1.3rem;
+}
+
+.msg-info span {
+	width: 50%;
+	color: #555;
+}
+
+.msg-info span.date {
+	text-align: right;
+	color: #222;
+}
+
+.msg-info span.subject {
+	width: 20%;
+	color: #AAA;
+}
+
+.msg-info p {
+	width: 80%;
+	color: #AAA;
+}
+
+.msg .msg-action {
+	position: relative;
+	width: 10%;
+	padding: 1.6rem 0 0 .9rem;
+}
+
+.msg-action i:before,
+.message i:before{
+	color: #828282;
+	padding: .4rem;
+}
+
+
+.msg-action .fa-star:hover:before,
+.msg-action .unfollow:before,
+.message .fa-star:hover:before,
+.message .unfollow:before{
+	color: #e4d304;
+}
+
+.msg-action .fa-envelope:hover:before,
+.msg-action .fa-envelope-open:before,
+.msg-action .fa-comment:hover:before,
+.msg-action .fa-comment-o:before,
+.message .fa-envelope-open:before,
+.message .fa-comment:hover:before,
+.message .fa-comment-o:before{
+	color: #2ca050;
+}
+
+/* start show message panel style */
+.in-pop #resault {
+	display: block !important;
+	margin-top: -3.5rem;
+}
+
+.message {
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+}
+
+.message .message-head {
+	display: flex;
+	width: 100%;
+	margin-bottom: 1.5rem;
+	border-bottom: .1rem solid #DDD;
+}
+
+.message-head .user{
+	width:4%;
+	display: block;
+	text-align: left;
+	position: relative;
+}
+
+.message-head .email {
+	width: 76%;
+	text-align: left;
+}
+
+.message-head .icones {
+	width: 20%;
+	display: block;
+	text-align: right;
+	position: relative;
+}
+
+.message .message-body {
+	text-align: left;
+	margin-bottom: 1.5rem;
+	border-bottom: .1rem solid #DDD;
+}
+
+.message-body .subject {
+	font-size: 1.6rem;
+	font-weight: bold;
+	text-decoration: underline;
+    margin-bottom: .3rem;
+}
+
+.message-body p {
+	font-size: 1.4rem;
+	color: #555;
+	text-indent: 4rem;
+	margin-bottom: .7rem;
+}
+.message-body div {display: flex;}
+
+.message-body div span {
+	width: 50%;
+	color: #777;
+	font-size: 1.3rem;
+}
+.message-body .name{text-align: left;}
+.message-body .time{text-align: right;}
+
+.message-respons {
+	display: flex;
+	flex-wrap: wrap;
+}
+.message-respons .msgo,.message-respons .sub{width: 100%}
+.message-respons input,
+.message-respons textarea {
+	border: .1rem solid #DDD;
+	box-shadow: 0 0 0.5rem #a1a6a991;
+}
+
+.message-respons textarea {
+	margin-top: .5rem;
+	padding: 1rem;
+    width: 100%;
+    height: 12rem;
+    font-family: 'Noto Serif', serif;
+}
+
+.message-respons .btn {
+	margin-top: 1rem;
+}
+
+/* new message link and panel */
+.new-message {
+	position: fixed;
+    top: 8rem;
+    right: 0.3rem;
+    display: block;
+    width: 4rem;
+    height: 4rem;
+    padding-top: .5rem;
+    background-color: #515865;
+    border: .2rem solid #15cadb;
+    border-radius: 100%;
+    text-align: center;
+    cursor: pointer;
+}
+.new-message:hover .fa-plus:before{color: #15cadb;}
+.new-message .fa-plus:before{font-weight: 300;}
+.new-one .rcvr {width: 49%;}
+.new-one .rcv-1{margin-right: 1%}
+.new-one .rcv-2{margin-left: 1%}
+.new-one .mesago {width: 100%;display: block;}
+/* pagination panel */

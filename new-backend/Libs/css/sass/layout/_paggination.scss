@@ -1,0 +1,24 @@
+.paggination {
+	width: 100%;
+	align-items: center;
+	margin-top: 1rem;
+	.dst-page {
+		padding: 1rem;
+		background-color: #eee;
+		@include prefixer(transition, background-color .3s ease-in-out, webkit moz ms o);
+		cursor: pointer;
+		&:hover {
+			background-color: #dedede;
+		}
+	}
+	.current {
+		background-color: $darkerColor;
+		color: $partnerColor;
+		&:hover {
+			background-color: $mainColor;
+		}
+	}
+	.numbers {
+		margin: 0 .3rem;
+	}
+}

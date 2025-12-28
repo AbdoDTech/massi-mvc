@@ -1,0 +1,105 @@
+/* start inputs */
+.inpt-area {
+	position: relative;
+	width: 100%;
+	margin-bottom: 2rem;
+}
+
+.inpt-area .inpt {
+	margin-bottom: 0;
+}
+
+.inpt {
+	display: block;
+	width: 100%;
+	padding: .9rem;
+	margin-bottom: 2rem;
+	border: .3rem solid $darkBorder;
+	@include prefixer(border-radius, .4rem, webkit moz ms o);
+	&:focus {
+		outline: none;
+		border-color: $mainColor;
+	}
+}
+
+textarea.inpt {
+	height: 10rem;
+}
+
+.inpt-select {
+	padding: 0.55rem;
+}
+
+.inpt-i {
+	position: absolute;
+	top: 1.2rem;
+	right: 1.2rem;
+	color: $darkBorder;
+}
+
+.qnt-inpt {
+	display: flex;
+    align-items: flex-end;
+    width: 10rem;
+    padding: 0.97rem;
+	border: .3rem solid $darkBorder;
+	@include prefixer(border-radius, .4rem, webkit moz ms o);
+    input {
+    	width: 100%;
+	    text-align: center;
+	    border: none;
+	    color: $fontColor;
+	    &:focus {
+	    	outline: none;
+	    }
+    }
+    i {
+    	cursor: pointer;
+    	&:hover {
+    		color: $mainColor;
+    	}
+    }
+}
+
+.incream-inpt {
+	width: 100%;
+	border-bottom: .1rem solid $borderColor;
+	align-items: center;
+	&:last-of-type {
+		border: none;
+		margin-bottom: 2rem;
+	}
+	.inpt-title{
+		width: 65%;
+	}
+}
+
+.inpt-action {
+	width: 30%;
+    align-items: center;
+	i {
+		display: block;
+	    color: #fff;
+	    padding: 1rem;
+	    font-size: 12px;
+	    background-color: $mainColor;
+	    cursor: pointer;
+		@include prefixer(border-radius, .4rem, webkit moz ms o);
+		@include prefixer(transition, all .3s ease-out, webkit moz ms o);
+		&:hover {
+	    	background-color: $partnerColor;
+		}
+	}
+	.fa-minus {
+		background-color: $partnerColor;
+		&:hover {
+	    	background-color: $mainColor;
+		}
+	}
+	.inpt {
+		margin: 0;
+	    width: 50%;
+	    border: none;
+	    text-align: center;
+	}
+}

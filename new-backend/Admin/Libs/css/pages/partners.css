@@ -1,0 +1,49 @@
+.partners-section {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+}
+
+.partners-section .p-header {
+	padding: 1rem 2rem;
+    background-color: #FFF;
+    width: 100%;
+    margin-bottom: 1rem;
+    border-top: .2rem solid #515865;
+}
+
+.partners-section .p-body {
+	display: flex;
+	justify-content: flex-start;
+	flex-wrap: wrap;
+	width: 100%;
+	margin-bottom: 2rem;
+}
+
+.p-body .partner {
+	width: 15%;
+	background-color: #FFF;
+	border-top: 0.2rem solid #515865;
+	padding: .6rem 1rem;
+	margin: 0 .83% 1rem;
+	text-align: center;
+	position: relative;
+	transition: all 0.8s ease;
+}
+
+.partner .deshow {
+	position: absolute;
+	top: .1rem;
+	right: .1rem;
+}
+
+.deshow:before{
+	color: #515865;
+	font-weight: lighter;
+}
+
+.partner img {
+	width: 100%;
+	background: unset;
+}
+

@@ -1,0 +1,223 @@
+.work-section,
+.info-section{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+	margin-bottom: 3rem;
+	position: relative;
+}
+
+/* start new orders panel */
+.work-section .new-orders{
+	width: 69%;
+	height: 30rem;
+	overflow-y: auto;
+	padding: 1rem;
+}
+
+.fly-err {
+	position: fixed;
+    top: 8rem;
+    right: 5rem;
+    padding: 1.6rem 2rem;
+    background-color: #92dc92d4;
+    color: #FFF;
+    z-index: 999;
+}
+
+.work-section h3,
+.info-section h3{
+	text-decoration: underline;
+	padding-left: .5rem;
+	background-color: #EEE;
+}
+
+.new-orders .new-ords {
+	padding: 0;
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+}
+
+.new-ords .new-order {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	border: .1rem solid #DDD;
+	padding: 0 .6rem;
+	margin-top: 1rem;
+	font-size: 1.4rem;
+	color: #888;
+	cursor: pointer;
+}
+.new-ords .new-order:hover{background-color: #EEE}
+.new-order span {width: 49%}
+.new-order .rgt {text-align: right}
+
+.new-order .fa:before{padding-right: .5rem}
+.new-order .fa-smile-o:before{color: #2ca050}
+.new-order .fa-meh-o:before{color: #e4d304}
+.new-order .fa-frown-o:before{color: #ce6565}
+
+/* show order panels */
+.order-action-block {
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+.order-action-block .err-msg {width: 100%}
+
+.order-action-block .btn {
+	width: 48%;
+	padding: 0.5rem !important;
+	margin: 2rem 0 0;
+}
+
+.order-action-block #action-result {
+	width: 100%;
+	margin-top: 1rem;
+}
+
+/* start linkes panel */
+.work-section .work-links {
+	width: 28%;
+	height: fit-content;
+	padding: 1rem;
+}
+
+.work-links li{
+	padding: .69rem 1rem;
+    border-bottom: .1rem solid #DDD;
+    cursor: pointer;
+}
+
+.work-links li:last-of-type{border: unset;}
+.work-links li:hover{background-color: #EEE;}
+.work-links li .fa:before{color: #888}
+
+/* new links panels ********************************************/
+/* live order panel */
+.new-live-order {
+	display: block;
+	width: 100%;
+}
+
+#prepar-prod {
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+}
+#prepar-prod .input-area {width: 40%}
+#prepar-prod .prp-prd {margin-top: 2.9rem;width: 16%;height: 3.1rem}
+
+.live-order {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	width: 100%;
+}
+.live-order .selected-prods{width: 100%;display: block;}
+.selected-prods .slctd-prod{
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	padding: .6rem 1rem;
+	border-bottom: .1rem solid #EEE;
+}
+.slctd-prod span {width: 68%;display: block;text-align: left;font-size: 1.4rem;}
+.slctd-prod input,.all-prods input {width: 15%;display: block;padding: .2rem .8rem}
+.live-order .all-prods {width: 100%;display: flex;justify-content: flex-end;padding: .6rem 1rem;margin-top: 1rem;}
+
+/* purchase panel */
+.new-chase{
+	display: block;
+	padding-bottom: 0;
+}
+
+.new-chase .source-side,
+.payment-side,
+.product-side{
+	display: flex;
+	flex-wrap: wrap;
+	width: 100%;
+}
+
+.source-side .input-area,
+.payment-side .input-area,
+.product-form .input-area,
+.product-side .input-area{
+	width: 50%;
+	padding: 0 1%;
+}
+
+.new-chase .product-side {
+	display: flex;
+	flex-direction: column;
+}
+
+.product-side .product-form {
+	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	border-top: .1rem solid #ccc;
+    margin-top: 2%;
+    padding-top: 1%;
+}
+
+.new-chase .result-side {
+	display: flex;
+	width: 100%;
+	padding-bottom: 2rem;
+}
+
+.result-side .new-add {
+	width: 48%;
+    height: fit-content;
+    margin: 4% 1% 0;
+}
+
+.new-chase .payment-side {
+	border-top: .1rem solid #ccc;
+	padding-top: 2%;
+    margin-top: 2%;
+}
+
+.result-side #form-result {
+	width: 48%;
+	margin: 1rem 0 0 1%;
+}
+/* message panel */
+.message-respons {
+	display: flex;
+	flex-wrap: wrap;
+}
+.message-respons .msgo,.message-respons .sub{width: 100%}
+.message-respons input,
+.message-respons textarea {
+	border: .1rem solid #DDD;
+	box-shadow: 0 0 0.5rem #a1a6a991;
+}
+
+.message-respons textarea {
+	margin-top: .5rem;
+	padding: 1rem;
+    width: 100%;
+    height: 12rem;
+    font-family: 'Noto Serif', serif;
+}
+
+.message-respons .btn {
+	margin-top: 1rem;
+}
+.new-one .rcvr {width: 49%;}
+.new-one .rcv-1{margin-right: 1%}
+.new-one .rcv-2{margin-left: 1%}
+.new-one .mesago {width: 100%;display: block;}
+
+/* start info section */
+.info-section .sent-orders,
+.info-section .delivres-orders{
+	width: 49%;
+	padding: 1rem;
+}

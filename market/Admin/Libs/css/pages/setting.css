@@ -1,0 +1,63 @@
+.personel-info { 
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+}
+
+.personel-info .personel-info-head {
+	display: flex;
+	justify-content: flex-start;
+}
+
+.personel-info-head .head-icon {
+	width: 50%;
+	margin: 0;
+	padding: 2rem 3.2rem;
+	cursor: pointer;
+}
+
+.personel-info-head .head-icon.active {background-color: #515865;color: #FFF;}
+
+.personel-info .personel-info-body,
+.layout-setting .lay-out-form {
+	padding: 2rem 3.2rem;
+	width: 100%;
+	min-height: 36rem;
+	border-top: 0.2rem solid #5CB138;
+}
+
+.personel-info-body .edit-my-info {
+	display: none;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	width: 100%;
+}
+
+.client-info-body .pass-edit {display: none;}
+.personel-info-body .edit-my-info.active, .layout-setting .lay-out-form {display: flex;}
+.setting .form-side{width: 49%;}
+.setting .prs-info-btn{margin-top: 3rem;width: 100%;}
+
+.layout-setting {margin-top: 2rem;}
+.layout-setting .layout-head {
+	padding: 1rem 3.4rem;
+    background-color: #515865;
+    color: #FFF;
+}
+.layout-setting .lay-out-form {justify-content: space-between;flex-wrap: wrap;}
+.lay-out-form textarea {
+	width: 100%;
+    height: 10.7rem;
+    margin-top: .65rem;
+    padding: .7rem 1rem;
+    font-family: 'Noto Serif', serif;
+    font-size: 1.5rem;
+}
+
+.setting .result {
+    display: block;
+    width: 50%;
+    margin: 2rem auto;
+    padding: 1rem 1.6rem;
+    text-align: center;
+}

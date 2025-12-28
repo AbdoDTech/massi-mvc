@@ -1,0 +1,40 @@
+.faq-sec {
+	flex-wrap: wrap;
+	align-items: flex-start;
+	.sec-head {
+		width: 100%;
+		margin: 3rem 0 5rem;
+	}
+	.new-qst {
+		width: 38%;
+		padding: 2rem;
+		.form-head {
+			margin: 0 0 2rem;
+		}
+	}
+	.faq {
+		width: 60%;
+		.faq-el {
+			padding: 2rem 2rem 0;
+			border-bottom: .3rem solid $borderColor;
+			&:last-of-type {
+				border: none;
+			}
+			.qst {
+				display: block;
+				margin-bottom: 2rem;
+				position: relative;
+				cursor: pointer;
+				.fa {
+					position: absolute;
+					top: 0;
+					right: 0;
+				}
+			}
+			.asr {
+				display: none;
+				margin-bottom: 2rem;
+			}
+		}
+	}
+}

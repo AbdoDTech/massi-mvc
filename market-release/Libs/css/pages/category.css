@@ -1,0 +1,155 @@
+/***********************************************************
+******************** category page *************************
+***********************************************************/
+.undr-cats{
+	display: none;
+}
+
+.undr-cats span{
+	display: block;
+    width: 30%;
+    text-align: left;
+    margin-top: 1rem;
+    margin-left: 2.4rem;
+    padding: 1rem 1.6rem;
+    border-top: .2rem solid #024e46;
+    position: relative;
+    cursor: pointer;
+}
+
+.undr-cats span i{
+	position: absolute;
+	right: 1.6rem;
+    top: 1.5rem;
+}
+
+.show-my-sous-cat {
+	display: flex !important;
+    width: 30%;
+    position: absolute;
+    top: 16.6rem;
+    left: 2.4rem;
+    z-index: 115;
+    background-color: #FFF;
+}
+
+.cat-content {
+	display: flex;
+	justify-content: space-between;
+	padding: 1rem 0;
+}
+
+.cat-content .cat-content-sidebar {
+	width: 18%;
+	height: fit-content;
+	display: block;
+	padding-top: 1rem;
+}
+
+.cat-content .fixed-bar {
+	position: fixed;
+	width: 19%;
+	top: 70px;
+}
+
+.cat-content-sidebar .hidden-cats{
+	display: flex;
+	flex-direction: column;
+	height: fit-content;
+	border-left: none;
+	border-top-right-radius: 10px;
+	border-bottom-right-radius: 10px;
+	transition: all 0.3s ease;
+	overflow: hidden;
+}
+
+.cat-content-sidebar .hidden-cats li{
+	display: block;
+	font-size: 1.2rem;
+	padding: 1rem 1.6rem;
+	border-bottom: 0.1rem solid #b2c2cf;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+.cat-content-sidebar .hidden-cats li:last-of-type{border: none;}
+
+.cat-content-sidebar .hidden-cats li.active{
+	background-color: #024e46;
+	color: #FFF;
+	font-size: 1.4rem;
+}
+
+.cat-content-sidebar .hidden-cats li:hover{
+	background-color: #024e46;
+	color: #FFF;
+}
+
+.cat-content-products {
+	width: 80%;
+	padding: 1rem;
+	display: flex;
+	flex-direction: column;
+}
+
+.all-products {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.all-products .product {
+	width: calc(92% / 5);
+}
+
+.all-products .product:nth-of-type(5n){
+	margin-right: 0;
+}
+
+.all-products .empty-cat {
+    display: block;
+    margin-left: 1rem;
+    padding: 1rem 1.5rem;
+    font-size: 1.6rem;
+    background-color: #fd6363e6;
+	color: #FFF;
+}
+
+@media (min-width: 721px) and (max-width: 1200px) {
+	.cat-content .cat-content-sidebar {width: 0}
+	.cat-content-products {width: 100%}
+	.undr-cats{display: block;width: 100%;}
+	.cat-content-sidebar .sous-cat-title,
+	.cat-content-sidebar .hidden-cats{display: none}
+	.cat-content .fixed-bar {position: absolute;width: 30%;top: 16.6rem}
+}
+
+@media (min-width: 411px) and (max-width: 720px) {
+	.cat-content .cat-content-sidebar {width: 0}
+	.cat-content-products {width: 100%}
+	.undr-cats{display: block;width: 100%;}
+	.cat-content-sidebar .sous-cat-title,
+	.cat-content-sidebar .hidden-cats{display: none}
+	.show-my-sous-cat {width: 40%;top: 20.8rem}
+	.undr-cats span {width: 40%}
+	.cat-content .fixed-bar {position: absolute;width: 40%;}
+}
+
+@media (min-width: 650px) and (max-width: 950px) {
+	.all-products .product {width: 23%}
+}
+
+@media (min-width: 411px) and (max-width: 650px) {
+	.all-products .product {width: 31%}
+}
+
+@media (max-width: 410px) {
+	.cat-content .cat-content-sidebar {width: 0}
+	.cat-content-products {width: 100%}
+	.undr-cats{display: block;width: 100%;}
+	.cat-content-sidebar .sous-cat-title,
+	.cat-content-sidebar .hidden-cats{display: none}
+	.show-my-sous-cat,
+	.undr-cats span {width: 90%}
+	.all .all-products .product {width: 48%}
+	.cat-content .fixed-bar {position: absolute}
+}

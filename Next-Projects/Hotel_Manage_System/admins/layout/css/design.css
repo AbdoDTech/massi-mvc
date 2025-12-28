@@ -1,0 +1,168 @@
+/* Start Main Rols */
+	
+h1 {
+	color: #777;
+	margin: 10px 0;
+}
+
+.dropdown-menu {
+	border-radius: unset;
+	background-color: #222;
+	padding: 0;
+}
+
+.dropdown-menu .divider {
+	margin: 0;
+	background-color: #f08246
+}
+
+.dropdown-menu > li > a{
+	color: #FFF;
+	padding: 15px 30px
+}
+
+.dropdown-menu > li > a:hover{
+	background-color: #f08246;
+	color: #FFF;
+}
+
+
+/* End Main Rols */
+
+/* Start Navbar */
+
+.navbar {
+	border-radius: unset;
+	margin-bottom: 0
+}
+
+.navbar-inverse .navbar-nav > li > a {
+	color: #FFF
+}
+
+.navbar-inverse .navbar-nav > .active > a, 
+.navbar-inverse .navbar-nav > .active > a:focus, 
+.navbar-inverse .navbar-nav > .active > a:hover {
+	background-color: unset;
+	color: #f08246
+}
+
+/* End Navbar */
+
+/* Start Index */
+
+.login-form {
+	background-color: #eee;
+	margin: 50px auto;
+	padding: 1px 30px 20px;
+	width: 420px;
+	border-radius: 5px;
+	border-left: 4px solid blue;
+}
+
+.login-form form input {
+	margin: 25px 0
+}
+
+.login-form form .btn {
+	margin-top: 0;
+	width: 190px;
+	margin: auto;
+}
+
+.error {
+	margin: auto;
+	background-color: #EEE;
+	border-left: 4px solid red;
+	border-radius: 5px;
+	padding: 10px;
+	width: 420px;
+	color: red
+}
+
+
+/* End Index */
+
+/* Start Rooms */
+
+.rooms-manage {
+	overflow: hidden
+}
+
+.rooms-manage .btn-group-vertical {
+	width: 100%
+}
+
+.rooms-manage .btn-group-vertical .btn{
+	text-align: left;	
+	padding: 15px
+}
+
+.rooms-manage .room {
+	
+	background-color: #EEE;
+	padding: 8px;
+	border-radius: 4px;
+	margin-bottom: 20px;
+	margin-top: 20px
+}
+
+.rooms-manage .room a{
+	text-decoration: none;
+}
+
+.rooms-manage .room h3 {
+	color: #FFF;
+	margin-top: 0;
+	border-radius: 4px;
+	padding: 7px;
+}
+
+.rooms-manage .room .green {
+	background-color: #399039
+}
+
+.rooms-manage .room .red {
+	background-color: #ce1a1a
+}
+
+.rooms-manage .room .blue {
+	background-color: #2a31b3
+}
+
+.rooms-manage .room p {
+	margin-left: 10px;
+	color: #222;
+}
+
+/* End Rooms */
+
+/* Start Restau */
+
+.restaurant button{
+	width: 200px;
+
+}
+
+.resto-info {
+	margin-top: 40px
+}
+
+.resto-info .rest-room {
+	padding: 5px 10px;
+	border: 1px solid #222;
+	border-radius: 10px;
+	background-color: #EEE
+}
+
+.resto-info .rest-room .tabla{
+	text-align: center;
+	color: #FFF;
+	background-color: #222;
+	margin: 10px;
+	height: 125px;
+	border-radius: 50%;
+	padding-top: 50px
+}
+
+/* End Restau */

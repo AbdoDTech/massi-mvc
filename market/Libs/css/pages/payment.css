@@ -1,0 +1,200 @@
+/***********************************************************
+******************** payment pagee ************************
+***********************************************************/
+
+.payment {
+	display: flex;
+	justify-content: space-between;
+	min-height: 68vh;
+	padding: 2.5rem;
+}
+
+.payment .left-side {
+	width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: fit-content;
+}
+
+/* start suggestions panel */
+.suggestion .seggestion-head h3{
+	position: relative;
+	overflow: hidden;
+}
+
+.suggestion .seggestion-head span{
+	color: #5cb138;
+    cursor: pointer;
+    display: inline-block;
+    margin-left: 2rem;
+    position: absolute;
+    right: 0.5rem;
+    top: 0.6rem;
+}
+
+.suggestion .seggestion-body {
+	display: flex;
+	justify-content: flex-start;
+    flex-wrap: wrap;
+    overflow: hidden;
+	padding: 2rem 1rem;
+	min-height: 70rem;
+}
+
+.seggestion-body .product {
+	width: calc(94% / 3);
+	margin: 0 1% 1rem;
+}
+
+.left-side .payment-info-head,
+.suggestion .seggestion-head {
+	padding: 0.3rem 2rem;
+	width: 100%;
+	border-top: 0.2rem solid #5CB138;
+}
+
+.left-side .payment-info-head h3,
+.suggestion .seggestion-head h3{text-align: left;}
+
+.left-side .payment-info-body {
+	width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 0;
+    padding-bottom: 3.2rem;
+    height: fit-content;
+    margin-bottom: 4rem;
+}
+
+.payment-info .client-order-info {
+	width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.client-order-info .form-side{
+	width: 45%;
+}
+
+.form-side .sele {
+	display: inline-block;
+	width: 49%;
+	margin: 2.5rem 0 0;
+}
+
+.sele label {
+	display: block;
+}
+
+.sele select {
+	width: 95%;
+	margin: 0 2.5%;
+	padding: 0.6rem;
+}
+
+.form-side .order-btn {
+	margin-top: 5.1rem;
+	width: 100%;
+	padding: 0.6rem 2rem !important;
+}
+
+.form-side .result {
+	margin-top: 2rem;
+    padding: 0.4rem;
+    display: block;
+    color: #fff;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.form-side .result.err {
+	display: block;
+    background-color: #fd5b5bbd;
+}
+
+.form-side .result.scc {
+	display: block;
+    background-color: #57ce84d6;
+}
+
+.payment .order-info {
+	width: 38%;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+}
+
+.payment .order-info .global-Info {
+	padding: 1rem 1.6rem;
+    margin: 0 0 4rem;
+    font-size: 1.4rem;
+}
+
+.order-info p{
+	display: flex;
+	justify-content: space-between;
+	width: 100%
+}
+
+.order-info p span {
+	display: block;
+	width: fit-content;
+}
+
+.payment .order-info .prods {padding: 1rem;}
+.payment .order-panel {margin-bottom: 2rem}
+
+.pop-up #resault #edit-cart{
+	display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+#resault #edit-cart .prod-row {
+	width: 48%;
+    display: block;
+    margin: 0 0 1rem;
+    font-size: 1.3rem;
+}
+
+#edit-cart .btn-edit{width: 100%}
+.payment .order-info .mod-btn{width: 100%;margin-top: 0;}
+.order-cnfrmtion p {width: 100%;}
+
+@media (min-width: 721px) and (max-width: 1200px) {
+	.payment-info .client-order-info{flex-direction: column;}
+	.client-order-info .form-side{width: 90%}
+	.seggestion-body .product {width: 48%}
+	.pop-up.edit-cart .in-pop{width: 50%;left: 25%;}
+}
+
+@media (min-width: 411px) and (max-width: 720px) {
+	.payment {flex-direction: column-reverse; padding: 1.5rem}
+	.payment .left-side {width: 100%}
+	.payment .order-info {width: 100%;flex-direction: column-reverse;}
+	.payment-info .client-order-info{flex-direction: column;}
+	.client-order-info .form-side{width: 90%}
+	.pop-up.edit-cart .in-pop{width: 70%;left: 15%;}
+	#resault #edit-cart .prod-row {width: 100%;}
+}
+
+@media (max-width: 410px) {
+	.payment {flex-direction: column-reverse;padding: .5rem}
+	.payment .left-side {width: 100%}
+	.payment .order-info {width: 100%;flex-direction: column-reverse;}
+	.payment-info .client-order-info{flex-direction: column;}
+	.client-order-info .form-side{width: 90%}
+	.pop-up.edit-cart .in-pop{width: 100%;left: 0%;}
+	#resault #edit-cart .prod-row {width: 100%;}
+}
+
+@media (min-width: 1050px) and (max-width: 1200px) {
+	.seggestion-body .product {width: 31%}
+}
+
+@media (max-width: 650px) {
+	.seggestion-body .product {width: 48%}
+}

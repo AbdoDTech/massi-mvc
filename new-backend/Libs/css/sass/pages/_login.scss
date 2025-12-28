@@ -1,0 +1,21 @@
+body {
+	background-color: $lightBack;
+}
+
+.authenticaion-panel {
+	width: 96%;
+	margin: 5rem auto;
+	min-height: 55.3rem;
+	.not-selected {
+		display: none;
+	}
+	@media #{$intSm}{
+		width: 70%;
+	}
+	@media #{$intMd}{
+		width: 50%;
+	}
+	@media #{$minLg}{
+		width: 35%;
+	}
+}

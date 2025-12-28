@@ -1,0 +1,128 @@
+ /***********************************************************
+*********************** login page *************************
+***********************************************************/
+
+.registration-page {
+	width: 40%;
+	min-height: 92.7vh;
+	margin: auto;
+	padding : 3rem;
+}
+
+.registration-page .back-home{
+	position: absolute;
+    top: 5.8%;
+    right: 0;
+    padding: .5rem 1rem;
+}
+
+.registration-page .column-form {
+	margin: 0;
+    width: 100%;
+    padding: 3rem 5rem;
+    border-top: 0.3rem solid #024e46;
+    display: none;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    overflow: hidden;
+}
+
+.registration-page .column-form .form-logo a {
+	display: block;
+	width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 0 0 3rem;
+}
+
+.column-form .form-logo h2{
+	cursor: pointer;
+	font-size: 50px;
+}
+
+.registration-page .login-side {
+	margin-bottom: 7.15rem;
+}
+
+.registration-page .respons {
+    font-size: 1.4rem;
+    transition: all 0.3s ease;
+    text-align: center;
+    height: 4.5rem;
+	margin-top: 1rem;
+}
+
+.respons .preloader img{
+    width: 30px;
+}
+
+.registration-page .respons.logged{
+	background-color: #024e46c7;
+	color: #FFF;
+	padding: 0.5rem;
+	margin-bottom: 0.5rem;
+}
+
+.registration-page .respons.not-logged{
+	background-color: #d85d5dc7;
+	color: #FFF;
+	padding: 0.5rem;
+	margin-bottom: 0.5rem;
+}
+
+.registration-page .page-header {
+	font-size: 3rem;
+	display: flex;
+	flex-direction: row;
+	border-bottom: none;
+	border-top-right-radius: 10px;
+	border-top-left-radius: 10px;
+	overflow: hidden;
+}
+
+.registration-page .page-header span{
+	display: block;
+	width: 100%;
+	margin: 0;
+	border: none;
+	padding: 1.5rem;
+	text-align: center;
+	cursor: pointer;
+	transition: all .6s ease;
+}
+
+.registration-page .page-header .selected {
+	background-color: #024e46;
+	color: #FFF;
+}
+
+.registration-page .login-side form,
+.registration-page .signup-side form {
+	display: flex;
+	justify-content: center;
+  	flex-direction: column;
+}
+
+form .login-btn {
+	margin-top: 2rem;
+}
+
+.registration-page .signup-side {
+	display: none;
+}
+
+.login-side #stay{margin-top: 1.5rem;}
+.login-side .forgot{text-align: center;margin-top: 1rem}
+
+@media (min-width: 721px) and (max-width: 1200px) {
+	.registration-page{width: 60%;}
+}
+
+@media (min-width: 411px) and (max-width: 720px) {
+	.registration-page{width: 80%;}
+}
+
+@media (max-width: 410px) {
+	.registration-page{width: 100%;padding: 0}
+	.registration-page .back-home{top: 13.8%}
+}

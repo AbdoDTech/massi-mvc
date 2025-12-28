@@ -1,0 +1,14 @@
+.order-action-block {
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+.order-action-block .err-msg {width: 100%}
+.order-action-block .btn {
+	width: 48%;
+	padding: 0.5rem !important;
+	margin: 2rem 0 0;
+}
+.order-action-block #action-result {width: 100%;margin-top: 1rem}
+.search-order {justify-content: flex-start !important}

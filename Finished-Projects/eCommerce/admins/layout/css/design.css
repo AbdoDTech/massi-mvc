@@ -1,0 +1,249 @@
+/* start my Roulls*/
+
+body{
+	font-size: 17px;
+}
+
+.fa{color: #444}
+
+/* Start Login Form */
+
+
+.login {
+	width: 300px;
+	margin: 100px auto
+}
+
+.login input {
+	margin-bottom: 10px
+}
+
+/* End Login Form */
+
+
+/* Start nav-bar */
+
+.navbar {
+	border: none;
+	border-radius: unset;
+	margin-bottom: 0;
+}
+
+.navbar-inverse .navbar-brand {
+	color: #f08246;
+	font-weight: bold;
+	padding-top: 14px
+}
+
+
+.navbar-inverse .navbar-nav li a {
+	color: #ffffff;
+	padding-top: 14px
+}
+
+.navbar-inverse .navbar-nav > li > a:focus, 
+.navbar-inverse .navbar-nav > li > a:hover {
+	color: #f08246
+}
+
+.navbar-nav li .dropdown-menu{
+	background-color: #101010;
+	border-radius: 0;
+	min-width: 215px;
+	padding: 0;
+	margin: 0
+}
+
+.dropdown-menu li a {
+	background-color: #101010;
+	color: #ffffff;
+	font-size: 17px;
+	padding: 15px;
+	padding-left: 30px
+}
+
+.dropdown-menu .divider {background-color: #690221; margin: 0}
+
+.dropdown-menu li a:focus, 
+.dropdown-menu li a:hover {
+	background-color: #f08246;
+	color: #fff
+}
+
+
+/* End Nav-Bar */
+
+/* Start Dashboard */
+
+.home-stat a{color: #fff; text-decoration: none}
+
+.home-stat .stat{
+	border-radius: 10px; 
+	padding: 5px;
+	color: #FFF
+}
+
+.home-stat .stat span{
+	font-size: 70px;
+	color: #FFF;
+}
+
+.home-stat .stat {position: relative;overflow: hidden;padding: 10px 20px;margin-bottom: 20px}
+
+.home-stat .st-memb{background-color:#2c3e50}
+
+.home-stat .stat i {position: absolute;color: #FFF;font-size: 90px;left: 20px;top: 28px;}
+
+.home-stat .stat .inf {float: right}
+
+.home-stat .st-pend{background-color:#ff7675}
+
+.home-stat .st-item{background-color:#16a085}
+
+.home-stat .st-comt{background-color:#c0392b}
+
+.latest{
+	margin-top: 25px
+}
+
+.latest .panel h4{display: inline;margin-left: 5px;}
+
+.latest .panel-heading .toggel-info i {color: #999;cursor: pointer;}
+
+.latest .panel-heading .toggel-info i:hover {color: #444}
+
+.latest .latest-us{margin-bottom: 0}
+
+.latest .latest-us li{padding: 6px; overflow: hidden}
+
+.latest .latest-us li:nth-child(odd) {background-color: #eee;}
+
+.latest .latest-us .btn{padding: 2px 6px;float: right;margin-right: 10px}
+
+.panel .panel-body .comment-box {overflow: hidden}
+
+.panel .panel-body .comment-box span {margin-bottom: 0}
+
+.panel .panel-body .comment-box textarea {margin: 8px 0px}
+
+.panel .panel-body .comment-box .btn {float: right;margin-left: 10px}
+
+.panel .panel-body hr {margin: 10px auto;}
+
+.panel .panel-body .comment-box:last-of-type ~ hr{
+	display: none;
+}
+
+/* End Dashboard */
+
+/*start members*/
+
+
+
+	/*start edit*/
+
+	h1 {
+		margin:40px 0 50px 0;
+		font-size: 50px;
+		font-weight: bold;
+		color: #666;
+		display: block;
+	}
+
+	button, html input[type="button"], 
+	input[type="reset"], 
+	input[type="submit"] {
+		width: 180px;
+		margin-top: 20px
+	}
+
+
+	/*end edit*/
+
+	/* Start Manage */
+	.main-table tr:first-child td {
+	background-color: #333;
+	color: #FFF;
+	}
+
+	.main-table .activate {margin-left: 4px}
+
+	.main-table tr td img {
+		max-height: 40px;
+		max-width: 40px;
+		padding: 2px;
+		background-color: #FFF;
+		border-radius: 2px;
+		border: 1px solid #eee;
+		box-shadow: 1px 1px 4px #eee
+	}
+
+	.err{margin-top: 40px}
+
+	/* End Manage */
+
+/*end members*/
+
+/* Start Categories */
+
+
+
+.categories .panel-body{padding-top: 0}
+
+.categories .cats{
+	margin-top: 15px;
+	margin-bottom: 20px;	
+	position: relative;
+	overflow: hidden;
+}
+
+.categories .ordering .active{
+	color: #f00;
+	font-weight: bold;
+}
+
+.categories .ordering a{
+	text-decoration: none;
+	color: #888;
+}
+
+.categories .cats:hover .hidden-butons{
+	right: 10px;
+}
+
+.categories .cats .hidden-butons {
+	-webkit-transition: all .5s ease-in-out;
+	-moz-transition: all .5s ease-in-out;
+	transition: all .5s ease-in-out;
+	position: absolute;
+	bottom: 0;
+	right: -120px
+}
+
+.categories .cats .hidden-butons a{
+	margin-left: 5px;
+}
+
+.categories .cats h4 {
+	margin-top: 0 0 10px;
+}
+
+.categories .cats:last-of-type ~ hr{
+	display: none;
+}
+
+.categories .cats span {
+	background-color: #2c3e50;
+	padding: 4px 12px;
+	margin-right: 8px;
+	border-radius:4px;
+	color: #FFF;
+}
+
+.ad-cag {margin-bottom: 20px}
+
+
+
+/* End Categories */
+
+.fix {clear: both;}

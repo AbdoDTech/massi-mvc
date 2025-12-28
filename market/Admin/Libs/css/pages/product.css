@@ -1,0 +1,43 @@
+.stq-panel {
+    width: 24%;
+    padding: 2rem 1.6rem;
+    margin-bottom: 3rem;
+    color: #fff;
+    border-top: 0.2rem solid #2d3747;
+    transition: all .3s ease;
+    cursor: pointer;
+}
+
+.stq-panel p,
+.stq-panel span{
+	font-size: 1.5rem;
+}
+
+#disc-prod h4 {
+	margin: -3rem 0 1rem;
+}
+
+#disc-prod .btn {
+	width: 100%;
+	margin-top: 3rem;
+}
+
+#resault .discounter {
+    padding: 0.6rem 1rem;
+    text-align: center;
+    background-color: #6da545;
+    color: #FFF;
+}
+
+.new-pro-table {
+    margin: 1rem 0 3rem !important;
+}
+
+.new-pro-table .table-instraction { 
+    padding: .5rem 1rem 1.5rem;
+    border-top: .2rem solid #2d3747;
+}
+
+.table-instraction p {
+    font-size: 1.4rem
+}

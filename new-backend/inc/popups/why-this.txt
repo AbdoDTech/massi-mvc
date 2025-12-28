@@ -1,0 +1,3 @@
+***folder objectif :
+	
+	this folder is created to separate popups on other components.

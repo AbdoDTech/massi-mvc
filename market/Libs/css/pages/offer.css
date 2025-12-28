@@ -1,0 +1,44 @@
+/***********************************************************
+********************** offer page **************************
+***********************************************************/
+
+.offer {
+	width: 100%;
+    min-height: 45.9rem;
+    padding: 2rem;
+}
+
+.offer .filter-panel {
+	display: block;
+	width: 98%;
+	margin: 0 1% 1rem;
+}
+
+.offer .offer-header {
+	text-align: left !important;
+	width: 98%;
+    margin: 0 1% 2rem;
+	padding: 1rem 2rem;
+	border-top: 0.2rem solid #5db139;
+}
+
+.offer-header .header-target {
+	color: #555;
+	font-style: italic;
+	font-weight: 500;
+}
+
+.offer .fetch-result {
+	display: block;
+	width: 100%;
+}
+
+.fetch-result .all-products {
+	display: flex;
+	flex-wrap: wrap;
+	width: 100%;
+}
+
+@media (max-width: 410px) {
+	.offer .offer-header {font-size: 1.4rem}
+}

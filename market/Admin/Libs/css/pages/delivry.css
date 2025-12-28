@@ -1,0 +1,160 @@
+/***********************************************************
+******************** delivry agent page ********************
+***********************************************************/
+/* nav bar */
+.nav-bar .user-box span {
+	display: block;
+	margin-top: 1rem;
+}
+
+/* page content */
+.wrapper-d {
+	margin-top: 7rem;
+}
+
+.delivry {
+	margin: 0.5rem auto;
+    padding: 2rem;
+    background-color: #FFF;
+    width: 60%;
+    box-shadow: 0 0 1rem #d8d4d4;
+}
+
+.delivry .delivry-form {
+	display: flex;
+	justify-content: space-around;
+}
+
+.dlv-agt-inp {
+	width: 70%;
+	margin-bottom: 0 ;
+}
+
+.dlv-agt-btn {
+	width: 30%;
+    margin: 2.8rem 0 0;
+    letter-spacing: 0.15rem;
+	padding: 0.5rem !important;
+}
+
+
+.delivry h3 {
+	font-size: 1.7rem;
+	padding: 0.5rem;
+	background-color: #15cadb;
+	border-bottom: 0.1rem solid #888;
+}
+
+.delivry .ord.show-map {
+	cursor: pointer;
+}
+
+.delivry .ord {
+    padding: 0.5rem;
+    display: block;
+    transition: all 0.3s ease;
+    border-bottom: 0.1rem solid #d8d8d8;
+}
+
+.delivry .ord:hover{
+	background-color: #15cadb;
+}
+
+.delivry .ord p{
+	width: 100%;
+	display: flex;
+    justify-content: space-between;
+}
+
+.delivry .ord p .name,
+.delivry .ord p .number,
+.delivry .ord p .icon {
+    text-align: left;
+}
+
+.delivry .ord p .name {
+	width: 30%
+}
+
+.delivry .ord p .number {
+	width: 60%;
+	font-size: 1.5rem;
+}
+
+.delivry .ord p .icon {
+	width: 10%;
+	position: relative;
+}
+
+.delivry .ord .adress{
+	font-size: 1.5rem;
+}
+
+.delivry .ord p .icon:before{
+	position: absolute;
+	top: 0.5rem;
+    right: 0;
+}
+
+@media (min-width: 768px) and (max-width: 1000px) {
+
+	.delivry {
+	    width: 80%;
+	}
+
+}
+
+@media (min-width: 410px) and (max-width: 768px) {
+
+	.delivry {
+	    width: 95%;
+	}
+
+	.dlv-agt-inp {
+	    font-size: 1.4rem !important;
+	}
+
+	.dlv-agt-btn {
+	    font-size: 1.2rem !important;
+	    margin: 2.8rem 0 0;
+	    padding: 0.75rem !important;
+	}
+
+	.delivry .ord p .name,
+	.delivry .ord p .number,
+	.delivry .ord p .icon,
+	.delivry .ord .adress {
+		font-size: 1.5rem !important
+	}
+
+}
+
+@media (max-width: 410px){
+
+	.delivry {
+	    width: 98%;
+	    padding: 0.5rem;
+	}
+
+	.dlv-agt-inp {
+	    font-size: 1.1rem !important;
+	}
+
+	.dlv-agt-btn {
+	    font-size: 1rem !important;
+	    margin: 2.3rem 0 0;
+	    padding: 0.85rem !important;
+	}
+
+	.delivry h3 {
+		font-size: 1.5rem;
+	}
+
+	.delivry .ord p .name,
+	.delivry .ord p .number,
+	.delivry .ord p .icon,
+	.delivry .ord .adress {
+		font-size: 1.3rem !important
+	}
+
+}

@@ -1,0 +1,290 @@
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	font-size: 62.5%;
+}
+
+body {
+	background-color: #FBFBFB;
+	font-family: 'Roboto Slab', sans-serif;
+	font-weight: 400;
+	line-height: 1.3;
+	letter-spacing: 1.4;
+	font-size: 1.7rem;
+	color: #444;
+	position: relative;
+	width: 100%;
+}
+
+ul, ol {
+	list-style-type: none;
+	padding: 0;
+	margin: 0;
+}
+
+a {
+	text-decoration: none;
+}
+
+select:focus{
+	outline: none;
+	border: none;
+}
+
+.panel {
+	background-color: #FFF;
+	padding: 2rem 4rem 4rem;
+	box-shadow: 0px 0px 14px 0px #ddd;
+	border-radius: 1rem;
+}
+
+.container {
+	width: 80rem;
+	margin: auto;
+}
+
+.text-center {
+	text-align: center;
+}
+
+/* buttons styling **************************************************************************************************************************/
+.btn {
+	height: 40px;
+    padding: 0.6rem 3rem;
+    text-align: center;
+    border: 0.2rem solid;
+    border-radius: 0.8rem;
+    transition: all .3s ease-in-out;
+    cursor: pointer;
+}
+
+.btn:focus {
+	outline: none;
+}
+
+.btn-main {
+	border-color: #00895e;
+	background-color: #00895e;
+	color: #FFF;
+}
+.btn-main:hover {
+	background-color: #FFF;
+	color: #00895e;
+}
+
+.btn-orange {
+	border-color: #ff5722;
+	background-color: #ff5722;
+	color: #FFF;
+}
+.btn-orange:hover {
+	background-color: #FFF;
+	color: #ff5722;
+}
+
+/* form styling *****************************************************************************************************************************/
+.form {
+	background-color: #FFF;
+	padding: 2rem 4rem 4rem;
+	box-shadow: 0px 0px 14px 2px #ddd;
+	border-radius: 1rem;
+}
+
+.form .form-header {
+	margin: 0 0 1.5rem;
+}
+
+.form .input-groupe {
+	width: 100%;
+}
+
+.form .input-area {
+	position: relative;
+	width: 49%;
+	margin-bottom: 2.5rem;
+}
+
+.input-area .input-i {
+	position: absolute;
+	bottom: 1.3rem;
+	right: 1rem;
+} 
+
+.input-area .input {
+	display: block;
+	width: 100%;
+	height: 40px;
+	padding: 1rem;
+	border: .2rem solid #aaa;
+	border-radius: 1rem;
+}
+
+.input-area .input:focus {
+	outline: none;
+	border-color: #00895e;
+}
+
+/* start inserting form ********************************************************************************************/
+.billing-form {
+	margin-top: 5rem;
+}
+
+.billing-form .client-section {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	border-bottom: 1px solid #aaa;
+}
+
+.billing-form .billing-section {
+	margin-top: 3.5rem;
+	margin-bottom: 3.5rem;
+	border-bottom: 1px solid #aaa;
+}
+
+.billing-section .input-groupe {
+	display: flex;
+	justify-content: space-between;
+}
+
+.input-groupe .diag {
+	width: 43%;
+}
+
+.input-groupe .quant, .input-groupe .price {
+	width: 24%;
+}
+
+.input-groupe .remove-area {
+	width: 5%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-bottom: 2.5rem;
+	cursor: pointer;
+}
+
+.remove-area:hover i{
+	color: red;
+}
+
+.billing-section .action-groupe {
+	width: 100%;
+	display: flex;
+	justify-content: flex-end;
+	margin-bottom: 2.5rem;
+}
+
+.action-groupe .input-area {
+	width: 30%;
+	margin: 0 3% 0 0;
+}
+
+.billing-form .btn-groupe {
+	width: 100%;
+	display: flex;
+	justify-content: flex-end;
+}
+
+/* billing styling **************************************************************************************************************************/
+
+.facture {
+	width: 100%;
+	padding: 2rem 3rem;
+}
+
+.facture .fac-head {
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	margin-bottom: 3rem;
+	padding: 0 2rem;
+}
+
+.facture .fac-head .header-title {
+	width: 100%;
+	margin-bottom: 2rem; 
+}
+
+.facture .fac-head .info-section {
+	width: 48%;
+}
+
+.facture .fac-head .info-section li {
+	margin-bottom: .5rem;
+	font-weight: bold;
+}
+
+.facture .fac-head .logo-section {
+	width: 48%;
+}
+
+.facture .fac-head .logo-section img {
+	width: 80%;
+	display: block;
+	margin: auto;
+}
+
+.facture .fac-body {
+	width: 100%;
+	margin-bottom: 3rem;
+}
+
+.facture .fac-body .bill-row {
+	width: 100%;
+	display: flex;
+	margin: 0;
+	padding: .5rem;
+}
+.facture .fac-body .bill-row:nth-child(even) {
+	background-color: #ff572266;
+}
+
+.facture .fac-body .bill-row .col-num {
+	width: 14%;
+}
+
+.facture .fac-body .bill-row .col-diag {
+	width: 36%;
+}
+
+.facture .fac-body .bill-row .col-quant {
+	width: 14%;
+}
+
+.facture .fac-body .bill-row .col-price {
+	width: 18%;
+}
+
+.facture .fac-body .bill-row .col-total {
+	width: 18%;
+}
+
+.facture .total-price {
+	width: 100%;
+	padding-right: 7rem;
+	margin-top: 2rem;
+	display: flex;
+	justify-content: flex-end;
+	font-style: italic;
+	font-weight: bold;
+}
+
+.facture .fac-footer {
+	width: 100%;
+	padding: 0 2rem;
+}
+
+.facture .fac-footer li {
+	margin-bottom: .5rem;
+}
+
+.facture .fac-footer li i {
+	margin-right: 1rem;
+}

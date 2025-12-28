@@ -1,0 +1,93 @@
+.new-chase {
+	display: block;
+	padding-bottom: 0;
+}
+
+.new-chase .source-side,
+.new-chase .payment-side{
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.source-side .input-area,
+.payment-side .input-area,
+.product-form .input-area{
+	width: 50%;
+	padding: 0 1%;
+}
+
+.new-chase .product-side {
+	display: flex;
+	flex-direction: column;
+}
+
+.product-side .product-form {
+	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	border-top: .1rem solid #ccc;
+    margin-top: 2%;
+    padding-top: 1%;
+}
+
+.new-chase .result-side {
+	display: flex;
+	width: 100%;
+	padding-bottom: 2rem;
+}
+
+.result-side .new-add {
+	width: 48%;
+    height: fit-content;
+    margin: 4% 1% 0;
+}
+
+.new-chase .payment-side {
+	border-top: .1rem solid #ccc;
+	padding-top: 2%;
+    margin-top: 2%;
+}
+
+.result-side #form-result {
+	width: 48%;
+	margin: 1rem 0 0 1%;
+}
+
+/* see purchase info */
+
+#resault #show-purchase-detail-panel {
+	border: none;
+}
+
+#show-purchase-detail-panel #purchase-detail-result {
+	width: 100%;
+}
+
+#purchase-detail-result li {
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	transition: all .3s ease;
+	cursor: pointer;
+}
+
+#purchase-detail-result .header,
+#purchase-detail-result li:hover{
+	background-color: #eee;
+}
+
+#purchase-detail-result li span {
+	display: block;
+	width: 20%;
+	text-align: center;
+}
+
+#purchase-detail-result li .numeric {
+	width: 5%;
+    padding-left: 1rem;
+	text-align: left;
+}
+
+#purchase-detail-result li .name-prod {
+	width: 35%;
+}

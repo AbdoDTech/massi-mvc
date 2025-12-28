@@ -1,0 +1,63 @@
+.drop-link {
+    padding: 1.4rem;
+	margin-left: 2rem;
+    margin-bottom: .6rem;
+    background-color: $darkerColor;
+    color: $partnerColor;
+	@include prefixer(transition, all .3s ease-in-out, webkit moz ms o);
+    &.active {
+    	background-color: $partnerColor;
+    	color: $mainColor;
+    }&:hover {
+    	background-color: $partnerColor;
+        color: $mainColor;
+    }
+	span {
+		margin-left: .5rem;
+	}
+}
+
+.drop-list {
+	display: none;
+	position: absolute;
+	top: 4.5rem;
+	z-index: 99;
+	padding: 1rem .7rem .1rem;
+	border: .1rem solid $borderColor;
+	@include prefixer(border-radius, .4rem, webkit moz ms o);
+	@include prefixer(box-shadow, 0 0 1px 0px #CCC, webkit moz ms o);
+	background-color: #fff;
+	color: $fontColor;
+	.list-item {
+		display: block;
+		padding: 0 .6rem .8rem;
+		font-size: .9em;
+		white-space: nowrap;
+		@media #{$maxSm}{
+			padding: 2rem 3rem 0;
+		}
+	}
+}
+
+.drop-list.larg {
+	width: 40rem;
+	padding: 1rem;
+	overflow-y: auto;
+	@media #{$minMd}{
+		max-height: 54rem;
+	}
+	.glbl-inf {
+		padding: 1rem;
+	}
+	.btn {
+		margin-bottom: 1rem;
+	}
+}
+
+.drop-down {
+	position: relative;
+	.drop-link {
+		display: block;
+		cursor: pointer;
+	}
+}

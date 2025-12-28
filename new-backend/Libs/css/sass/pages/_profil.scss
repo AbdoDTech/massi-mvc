@@ -1,0 +1,203 @@
+.profil {
+	margin-top: 2rem;
+	min-height: 70vh;
+
+	/* start sidebar */
+	.profil-sidebar {
+		width: 22%;
+		height: fit-content;
+		padding: 1rem 2rem;
+		.sidebar-head {
+			margin-bottom: 2rem;
+    		padding-bottom: 1rem;
+    		border-bottom: 0.1rem solid $borderColor;
+			.user-img {
+				width: 23%;
+				margin-right: 4%;
+			}
+			.user-desc {
+				width: 73%;
+				.user-name {
+					margin: 0.5rem 0;
+				}
+				.user-phone {
+					margin: 0;
+					color: $clearFont;
+				}
+			}
+		}
+		.side-links {
+			.side-link {
+				width: 100%;
+				padding: .5rem 0;
+				cursor: pointer;
+				@include prefixer(transition, all .3s ease-in-out, webkit moz ms o);
+				&:hover {
+					color: $mainColor;
+				}
+				i {
+					width: 25px;
+				}
+			}
+		}
+	}
+	/* page-content */
+	.profil--content {
+		width: 74%;
+		.row-title {
+			font-size: 2.5rem;
+			width: 100%;
+			margin-bottom: 2rem;
+		}		
+	}
+}
+
+/* index view */
+.current-info {
+	flex-wrap: wrap;
+	margin-bottom: 5rem;
+	.current-order, .current-cart {
+		padding: 1rem 2rem;
+		width: 48%;
+		h3 {
+			margin: 0 0 1rem;
+		}
+	}
+	.current-order li{
+		display: flex;
+		justify-content: space-between;
+		padding: .5rem 0;
+		border-bottom: .1rem solid $borderColor;
+		&:last-of-type {
+			border: none;
+		}
+		span {
+			display: inline-block;
+		}
+	}
+}
+
+/* statistic section */
+.user-statistc {
+	margin-bottom: 5rem;
+	.statistc-head {
+		align-items: center;
+		margin-bottom: 2rem;
+		h2 {
+			width: fit-content;
+			margin: 0;
+		}
+		.inpt {
+			width: 18rem;
+			height: 4rem;
+			margin-bottom: 0;
+			margin-left: 1rem;
+		}
+	}
+	.statistic-panel {
+		padding: 1rem;
+		width: 32%;
+		position: relative;
+		background-image: url('../../images/statistics.png');
+		background-repeat: no-repeat;
+		background-position: 97% 45%;
+		.statistic-title {
+			margin: 0;
+		    font-size: 35px;
+		    line-height: 1;
+		    font-weight: unset;
+		    margin-bottom: 1rem;
+		}
+		.statistic-desc {
+			margin: 0;
+		}
+	}
+}
+
+.orders-section {
+	.section-body {
+		width: 100%;
+		padding: 1rem 2rem;
+		.order {
+			width: 100%;
+			border-bottom: .1rem solid $borderColor;
+			padding: 1rem .5rem;
+			&:last-of-type {
+				border: none;
+			}
+			.col {
+				width: 19%;
+				i {
+					padding: 0 .7rem;
+    				cursor: pointer;
+				}
+				.fa-refresh:hover {
+					color: $greenColor;
+				}
+				.fa-edit:hover {
+					color: $mainColor;
+				}
+				.fa-eye:hover {
+					color: $partnerColor;
+				}
+			}
+		}
+		.action {
+			text-align: right;
+		}
+	}
+}
+
+/* wish-list view */
+.wish-section {
+	margin-bottom: 5rem;
+}
+
+.instractions {
+	margin-bottom: 4rem;
+	.help {
+		padding: 2rem;
+		margin-bottom: 2rem;
+		background-color: #eee;
+		h4 {
+			margin: 0 0 1rem;
+		}
+		p {
+			margin: 1rem 0 0;
+		}
+	}
+}
+
+.client-info {
+	.client-info-head {
+		.head-icon {
+			width: 49%;
+			padding: 1rem;
+			margin: 0 0 2rem;
+			cursor: pointer;
+			@include prefixer(transition, all .3s ease-in-out, webkit moz ms o);
+			&:hover {
+				background-color: $mainColor;
+				color: #fff;
+			}
+			i {
+				margin-right: 1rem;
+			}
+		}
+		.active {
+			background-color: $mainColor;
+			color: #fff;
+		}
+	}
+	.client-info-body {
+		.edit-form {
+			display: none;
+			.form-side {
+				width:49%;
+			}
+		}
+		.edit-form.active {
+			display: flex;
+		}
+	}
+}

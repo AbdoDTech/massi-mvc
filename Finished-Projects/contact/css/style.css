@@ -1,0 +1,58 @@
+/* Start Form */
+
+body {
+	background-image: url(../image/backgd.jpg);
+	background-size: cover;
+}
+
+
+form {
+	width: 450px;
+	margin: 50px auto;
+}
+
+form h1 {color: #fff;font-family: 'Dancing Script', cursive;font-weight: bold}
+
+form .form-group{}
+
+form input {
+	padding-left: 32px
+}
+
+form input,
+form textarea {
+	margin-bottom: 20px	
+}
+
+form .send-icon {
+	top: 15px;
+    color: #fff;
+    left: 116px;
+}
+
+form textarea {
+	height: 200px !important
+}
+
+form i{
+	height: 0;
+    float: left;
+    position: relative;
+    top: -44px;
+    left: 10px;
+    color: #b3b4bd
+}
+
+form .my-btn {
+	background-color: #E37947;
+	border: 1px solid #C492C9;
+	border-radius: 6px;
+	color: #fff;
+	padding: 10px;
+	padding-right: 32px;
+	font-weight: bold
+}
+form .alert{ margin-bottom: 10px }
+
+form .alert-info{font-weight: 600}
+

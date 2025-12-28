@@ -1,0 +1,47 @@
+.filter-bar {
+	display: none;
+	min-height: 78vh;
+	padding: 1rem 2rem;
+	margin-top: 2rem;
+	background-color: #eeeeee;
+	@media #{$maxSm}{
+		width: 100%;
+		height: 60vh;
+		overflow-y: auto;
+		position: absolute;
+		z-index: 99;
+		top: 6rem;
+		left: 0;
+	}
+	@media #{$intMd}{
+		width: 33%;
+		display: block;
+	}
+	@media #{$minLg}{
+		width: 25%;
+		display: block;
+	}
+	ul {
+		margin-bottom: 2rem;
+		padding-bottom: .5rem;
+		border-bottom: .1rem solid $darkBorder;
+		&:last-of-type {
+			border-bottom: none;
+		}
+		@media #{$maxSm} {
+			margin-bottom: 4rem;
+		}
+		h3 {
+			margin: 0 0 1rem;
+		}
+		li {
+			margin: 0 1rem .5rem;
+			@media #{$maxSm}{
+				display: inline-block;
+				margin-right: 2rem;
+			}
+			input {
+			}
+		}
+	}
+}

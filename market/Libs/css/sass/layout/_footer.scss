@@ -1,0 +1,110 @@
+.site-footer {
+	background-color: $mainColor;
+	color: #FFF;
+	padding: 2rem 0;
+	.container {
+		flex-wrap: wrap;
+		.intro {
+			width: 100%;
+			margin-bottom: 10%;
+			@media #{$minSm}{
+				width: 50%;
+				padding-right: 4%;
+			}
+			@media #{$minMd}{
+				width: 38%;
+				padding-right: 4%;
+				margin-bottom: 0;
+			}
+			.logo {
+			    font-size: 4.5rem;
+			    font-weight: 500;
+			}
+			p{
+				margin-top: 2rem;
+			}
+		}
+		.information{
+			width: 100%;
+			margin-bottom: 10%;
+			@media #{$minSm}{
+				width: 50%;
+			}
+			@media #{$minMd}{
+				width: 21%;
+				margin-bottom: 0;
+			}
+		}
+		.client-space{
+			width: 100%;
+			margin-bottom: 10%;
+			@media #{$minSm}{
+				width: 50%;
+			}
+			@media #{$minMd}{
+				width: 18%;
+				margin-bottom: 0;
+			}
+		}
+		.contact {
+			width: 100%;
+			margin-bottom: 10%;
+			@media #{$minSm}{
+				width: 50%;
+			}
+			@media #{$minMd}{
+				width: 23%;
+				margin-bottom: 0;
+			}
+			.contact-info {
+				display: block;
+				i {
+					color: $partnerColor;
+				}
+			}
+			.contact-links {
+				margin-top: 2rem;
+				i {
+					margin-right: 4rem;
+					color: $darkerColor;
+					cursor: pointer;
+					@include prefixer(transition, all .3s ease-in-out, webkit moz ms o);
+					&:hover {
+						color: $partnerColor;
+					}
+				}
+			}
+		}
+		h3 {
+			margin-top: 0;
+			margin-bottom: 2rem;
+			color: $partnerColor;
+		}
+		li a {
+			color: #FFF;
+			@include prefixer(transition, all .3s ease-in-out, webkit moz ms o);
+			&:hover {
+				color: $partnerColor;
+			}
+		}
+	}
+}
+
+.last-footer {
+	background-color: $darkerColor;
+    color: #FFF;
+    margin-bottom: 0;
+    padding: 2rem 0;
+    .dev-footer {
+    	margin-bottom: 0;
+    	.social-info {
+    		width: 15%;
+    	}
+    	a {
+    		color: #FFF;
+    		&:hover {
+    			color: $partnerColor;
+    		}
+    	}
+    }
+}

@@ -1,0 +1,153 @@
+.product {
+	margin-bottom: 2rem;
+	overflow: hidden;
+	@include prefixer(transition, all .3s ease-in-out, webkit moz ms o);
+	&:hover {
+		border-color: $mainColor;
+	}
+	&:hover .res-img{
+		transform: scale(1.1, 1.1);
+	}
+	.product-img {
+		overflow: hidden;
+	}
+	.product-info {
+		padding: 5.3%;
+		.info-head {
+		    margin: 0;
+		    margin-bottom: 1.5rem;
+		    overflow: hidden;
+		    height: 12rem;
+			@media #{$minSm}{
+			    height: 9rem;
+			}
+			@media #{$minMd}{
+			    height: 5rem;
+			}
+			@media #{$minLg}{
+			    height: 4rem;
+			}
+		}
+		.price-area {
+		    padding-bottom: 8%;
+		    font-size: .85em;
+		    .product-price {
+		    	display: none;
+		    	color: $clearFont;
+		    	text-decoration: line-through;
+		    }
+		    .product-price.discounted {
+		    	display: inline-block;
+		    }
+		    .new-price.discounted {
+		    	color: $redColor;
+		    	margin-left: .3rem;
+		    }
+		    .discount {
+		    	background-color: $redColor;
+				color: #FFF;
+				margin-left: .3rem;
+				padding: .3rem;
+		    }
+		}
+		.actions {
+			padding: 1rem 1rem 0;
+			.fa {
+				@include prefixer(transition, all .3s ease-in-out, webkit moz ms o);
+				cursor: pointer;
+			}
+			.fa-eye:hover {
+				color: $partnerColor;
+			}
+			.fa-heart:hover {
+				color: $redColor;
+			}
+			.fa-cart-plus:hover {
+				color: $greenColor;
+			}
+		}
+	}
+}
+
+.product-hor {
+	@media #{$maxXs}{
+		width: 100%;
+	}
+	.prod-img {
+		width: 30%;
+		overflow: hidden;
+		&:hover .res-img{
+			transform: scale(1.1, 1.1);
+		}
+		@media #{$maxXs}{
+			display: none;
+		}
+	}
+	.product-info {
+		width: 70%;
+	    padding: 1rem;
+		@media #{$maxXs}{
+			width: 100%;
+		}
+	    li {
+	    	margin-bottom: .6rem;
+    		padding-bottom: .2rem;
+    		border-bottom: 1px solid $borderColor;
+	    	&:last-child {
+	    		align-items: flex-end;
+	    		margin-top: 2rem;
+	    		margin-bottom: 0;
+    			padding-bottom: 0;
+    			border-bottom: none;
+	    		.btn {
+	    			margin-bottom: 0;
+	    		}
+	    	}
+	    }
+	}
+}
+
+.cart-info {
+	@media #{$maxSm}{
+		padding: 2rem 2rem 0;
+	}
+}
+
+.side-prod {
+	position: relative;
+	margin-bottom: 1rem;
+	@include prefixer(transition, all .3s ease-in-out, webkit moz ms o);
+	cursor: pointer;
+	overflow: hidden;
+	&:hover {
+		border-color: $mainColor;
+	}
+	&:hover img{
+		transform: scale(1.1, 1.1);
+	}
+	i:before{
+		position: absolute;
+		top: 0.5rem;
+		right: 0.5rem;
+	}
+	i:hover{
+		color: $redColor;
+	}
+	.side-prod--caption {
+		width: 22.5%;
+		height: 22.5%;
+		overflow: hidden;
+	}
+	.side-prod--info {
+		width: 77.5%;
+		padding: 1rem; 
+		font-size: .7em;
+		background-color: #FFF;
+		.info-row {
+		    width: 100%;
+		    display: block;
+		    overflow: hidden;
+		}
+	}
+}
+

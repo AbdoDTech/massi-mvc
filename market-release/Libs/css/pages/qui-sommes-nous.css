@@ -1,0 +1,19 @@
+.inforamtion-head {
+text-align: center;
+padding: 2rem;
+}
+
+.sogna-logo {
+width: 34%;
+margin: auto;
+overflow: hidden;
+}
+
+.sogna-logo img {width: 100%;}
+
+.terms h2 {margin-bottom: 3rem;}
+
+.terms .term h3{text-align: left;}
+
+.terms .term p{margin-bottom: 1.5rem;}
+.terms .term p:last-of-type{margin-bottom: 3rem;}

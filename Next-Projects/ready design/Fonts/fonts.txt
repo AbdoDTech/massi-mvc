@@ -1,0 +1,3 @@
+Cabin (Heading & Content Text) - http://www.google.com/fonts/specimen/Cabin
+Lora (Some Places Content Text)    - http://www.google.com/fonts/specimen/Lora
+Font Awesome (Icons)   -   http://fortawesome.github.io/Font-Awesome/ 

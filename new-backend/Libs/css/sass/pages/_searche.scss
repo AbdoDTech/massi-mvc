@@ -1,0 +1,38 @@
+.searche {
+	align-items: flex-start;
+	position: relative;
+	.resault-wraper {
+		width: 100%;
+		@media #{$intMd}{
+			width: 65%;
+		}
+		@media #{$minLg}{
+			width: 75%;
+		}
+		.filters {
+			margin: 2rem 0;
+			min-height: 10rem;
+			align-items: flex-start;
+			flex-wrap: wrap;
+			.show-filter-bar {
+				display: none;
+				background-color: $mainColor;
+				color: $partnerColor;
+				@media #{$maxSm}{
+					display: inline-block;
+				}
+			}
+			span{
+				padding: 1rem;
+				margin-right: 1rem;
+				margin-bottom: 1rem;
+				background-color: #eeeeee;
+				@include prefixer(transition, background-color .3s ease-in-out, webkit moz ms o);
+				cursor: pointer;
+				&:hover {
+					background-color: #dedede;
+				}
+			}
+		}
+	}
+}

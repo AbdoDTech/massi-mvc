@@ -1,0 +1,77 @@
+.payment {
+	padding-top: 1rem;
+	align-items: flex-start;
+	flex-wrap: wrap;
+	.payment-info {
+		width: 100%;
+		@media #{$intMd}{
+			width: 48%;
+		}
+		@media #{$minLg}{
+			width: 60%;
+		}
+		.personal-info {
+			margin-bottom: 3rem;
+			.row-title {
+				margin-bottom: 1rem;
+			}
+			.client-order-info {
+				width: 100%;
+				border-bottom: .1rem solid $borderColor;
+				flex-wrap: wrap;
+				.form-side {
+					width: 49%;
+					@media #{$maxMd}{
+						width: 100%;
+					}
+				}
+				.respons {
+					height: 8rem;
+				}
+			}
+		}
+		.suggestion {
+			.row-title {
+				position: relative;
+				margin-bottom: 1rem;
+				i {
+					font-size: 1.8rem;
+					padding: 1rem;
+					background-color: $mainColor;
+					color: $partnerColor;
+					position: absolute;
+					top: 1.5rem;
+					right: 0;
+					cursor: pointer;
+					&:hover {
+						background-color: $darkerColor;
+					}
+				}
+			}
+		}
+	}
+	.order-info {
+		width: 100%;
+		padding: 1.5rem 2rem;
+	    margin-top: 6.5rem;
+	    background-color: #eee;
+	    border: .3rem solid $borderColor;
+		@media #{$maxSm}{
+			order: -1;
+			margin: 3rem 0;
+		}
+		@media #{$intMd}{
+			width: 48%;
+		}
+		@media #{$minLg}{
+			width: 36%;
+		}
+		.global-Info {
+			border-bottom: .1rem solid $borderColor;
+			margin-bottom: 2rem;
+			p {
+				margin: 0 0 1rem;
+			}
+		}
+	}
+}

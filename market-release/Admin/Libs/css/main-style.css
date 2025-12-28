@@ -1,0 +1,958 @@
+/***********************************************************
+********************** Global Rules ************************
+***********************************************************/
+
+/* used colors for theme 
+color-1 : #15cadb; blue
+color-1 : #2d3747; black
+color-2 : #5ca2a2; blue
+color-2 : #515051; black
+color-3 : #616974; dark-grey
+used colors for theme */
+
+*,
+*::before,
+*::after {
+	margin: 0;
+	padding: 0;
+	box-sizing: inherit;
+}
+
+*:focus {
+    outline: none;
+}
+
+html {
+	font-size: 62.5%;
+}	
+
+body {
+	font-family: 'Noto Serif', serif;
+	font-size: 1.6rem;
+	line-height: 1.7;
+	letter-spacing: .1rem;
+	background-color: #FFF;
+	color: #2d3747;
+	box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6, p, span {
+	font-weight: 500;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+a:hover {
+	color: inherit;
+}
+
+ul {
+	list-style: none;
+}
+
+input,
+select {
+    font-family: 'Noto Serif', serif;
+    color: #2d3747;
+    font-size: 1.5rem;
+}
+
+/***********************************************************
+********************* UI elements **************************
+***********************************************************/
+
+/* Button Classes */
+.btn {
+	display: inline-block;
+	margin-top: 1.5rem;
+	padding: .4rem .8rem !important;
+	font-size: 1.6rem;
+	text-align: center;
+	box-shadow: 0 0 1.5rem #00000018;
+	transition: all .3s ease;
+	font-weight: bold;
+	height: auto;
+	cursor: pointer;
+}
+
+td .btn {
+	font-size: 1.2rem;
+	margin-top: 0;
+	padding: 0.5rem 1rem !important;
+}
+
+.btn::first-letter{
+	text-transform: uppercase;
+}
+
+.btn--block{
+	display: block;
+}
+
+.btn--grey {
+	background-color: #b2c2cf;
+	color: #FFF;
+	border: .1rem solid #b2c2cf;
+}
+
+
+.btn--blue {
+	background-color: #515865;
+	color: #FFF;
+	border: .1rem solid #515865;
+}
+
+.btn--green {
+	background-color: #6da545;
+	color: #FFF;
+	border: .1rem solid #6da545;
+}
+
+.btn--white {
+	background-color: #FFF;
+	color: #6da545;
+	border: .1rem solid #6da545;
+}
+
+.btn--brown {
+	background-color: #ab726f;
+	color: #FFF;
+	border: .1rem solid #ab726f;
+}
+
+.btn--red {
+	background-color: #e64848;
+	color: #FFF;
+	border: .1rem solid #e64848;
+}
+
+/* btn hover effect */
+.btn--grey:hover {
+	background-color: #FFF;
+	color: #b2c2cf;
+}
+
+
+.btn--blue:hover {	
+	background-color: #FFF;
+	color: #515865;
+}
+
+.btn--green:hover {
+	background-color: #FFF;
+	color: #6da545;
+}
+
+.btn--brown:hover {
+	background-color: #FFF;
+	color: #ab726f;
+}
+
+.btn--red:hover {
+	background-color: #FFF;
+	color: #e64848;
+}
+
+/* Input Classes */
+.input-area {
+	display: block;
+    margin-bottom: 1.5rem;
+    padding: 0;
+    font-size: 1.4rem;
+    text-align: left;
+    transition: all .3s ease;
+}
+
+.input-area input ,
+.input-area .inpt {
+	display: block;
+    width: 100%;
+    padding: 0.6rem 1rem;
+    margin-top: 0.5rem;
+	border: 0.1rem solid #bbb;
+	height: 3.2rem;
+}
+
+/* images classes */
+
+.round-img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 100%;
+	overflow: hidden;
+}
+
+.round-img img {
+	width: 100%;
+	height: 100%;
+	border-radius: 100%
+}
+
+.squar-img {
+	display: block;
+	width: 100%;
+	height: auto;
+	overflow: hidden;
+	background-color: #FFF;
+	padding: 0.2rem;
+	border: 0.1rem solid #AAAAAA;
+    transition: all 0.3s ease;
+}
+
+.squar-img img {
+	width: 100%;
+	height: 100%;
+}
+
+.squar-img:hover {
+	transform: scale(1.05, 1.05);
+}
+
+/* Error and Success Messages */
+
+.-msg {
+	display: none;
+}
+
+.scc-msg ,
+.err-msg {
+	width: 100%;
+    margin: 5px auto;
+    padding: 2rem;
+	text-align: center;
+    text-decoration: underline;
+    position: relative;
+}
+
+.err-msg {
+    background-color: #ffa0a0d6;
+    color: #461313;
+}
+
+.scc-msg {
+    background-color: #a6e2aad6;
+    color: #477b5f;
+}
+
+.scc-msg .fa-close,
+.err-msg .fa-close {
+	position: absolute;
+	top: 0.2rem;
+	right: 0.2rem;
+}
+
+/* global classes */
+
+.darker-shad {
+	box-shadow: 0 0 6px 0px #BBB;
+}
+
+.dark-shad {
+	box-shadow: 0 0 7px -1px #BBB;
+}
+
+/* icons classes */
+
+.fa:before {
+	color: #FFF;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.colored.fa:before {
+	color: #475156;
+}
+
+.fa-close:hover:before{
+	color: red;
+}
+
+.fa-trash:hover:before{
+	color: red;
+}
+
+.fa-edit:hover:before{
+	color: #399439;
+}
+
+#form-result {
+	display: block;
+    width: 47.2%;
+    padding: 1rem;
+	margin: 1rem 0 0 2.8%;
+    overflow: hidden;
+    text-align: center;
+}
+
+#form-result.scc {	
+	background-color: #a6e2aad6;
+    color: #477b5f;
+}
+
+#form-result.err {
+	background-color: #ffa0a0d6;
+    color: #461313;
+}
+
+.preloader {
+	width: 100%;
+	display: block;
+	background-color: unset;
+	text-align: center !important;
+}
+
+.preloader img{
+	width: 5%;
+}
+
+#form-result .preloader img{
+	width: 5rem;
+}
+
+.role .preloader img{
+	width: 5%;
+}
+
+/***********************************************************
+*********************** Main Page **************************
+***********************************************************/
+
+#wrapper {
+	display: flex;
+	width: 100%;
+	height: 100%;
+}
+
+#page-wrapper {
+	width: 84%;
+	display: block;
+	margin-top: 5rem;
+	padding: 3rem;
+	transition: width 0.5s;
+}
+
+#page-wrapper.all-size {
+	width: 94.5%;
+}
+
+/***********************************************************
+********************* Navigation bar ***********************
+***********************************************************/
+
+.nav-bar {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	z-index: 9999;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: #515865;
+    border-bottom: 0.1rem solid #15cadb;
+    padding: 0rem 1.8rem;
+    font-size: 3rem;
+}
+
+.logo-box,
+.user-box {
+	margin: 0;
+}
+
+.logo-box {
+	width: 40%;
+}
+
+.user-box {
+	width: 60%;
+	text-align: right;
+	font-size: 2rem;
+	display: flex;
+	justify-content: flex-end;
+}
+
+.user-box .my-icon{
+	position: relative;
+	display: block;
+	padding: .8rem 0 .8rem 3.2rem;
+}
+
+.user-box .my-icon:hover .fa:before,
+.user-box .my-icon.active .fa:before{
+	color: #15cadb
+}
+
+.user-box .my-icon .my-not {
+	padding: 0 .4rem;
+	background-color: #da6464;
+	color: #FFF;
+	font-size: 1rem;
+	display: none;
+	border-radius: 100%;
+	margin: 0 -.6rem;
+}
+
+.user-box .drop-down{
+	padding: 0;
+    margin: 0;
+    text-align: left;
+    border-bottom: none;
+    color: #999;
+    position: absolute;
+    z-index: 99;
+    right: 0.3rem;
+    top: 5rem;
+    background-color: #FFF;
+    display: none;
+    overflow-y: auto;
+}
+
+.user-box .message-drop {
+	right: 12.3%;
+	width: 25%;
+    height: 30rem;
+}
+
+.message-drop .drop-down-child {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	width: 100%;
+}
+
+.drop-down-child .name{
+	width: 60%;
+	color: #555
+}
+
+.drop-down-child .name .colored:before{
+	padding: 0 .5rem;
+}
+
+.drop-down-child .date{
+	width: 38%;
+	text-align: right;
+	font-size: 1.3rem;
+}
+
+.drop-down-child .msg{
+	width: 100%;
+	overflow: hidden;
+	font-size: 1.3rem;
+}
+
+.message-drop .see-all {
+	display: block;
+	width: 100%;
+	padding: 1rem 1.6rem;
+	text-align: center;
+}
+
+.user-box .notification {
+	right: 7%;
+}
+
+.user-box .user-info {
+	right: 1.6%;
+}
+
+.user-box .drop-down .drop-down-child {
+	font-size: 1.6rem;
+    border-bottom: 0.1rem solid #CCC;
+    padding: .5rem 1.2rem;
+    word-wrap: unset;
+    transition: all .5s;
+}
+
+.user-box .drop-down .drop-down-child:hover {
+	background-color: #DCDCDC;
+} 
+
+/***********************************************************
+************************ side-bar **************************
+***********************************************************/
+
+#sidebar-holder {
+	width: 16%;
+	height: 100%;
+	display: block;
+	padding: 0;
+	margin: 0;
+	margin-top: 5rem;
+	transition: width 1s;
+}
+
+#sidebar-holder.sidebar-none,
+#sidebar.collapsed {
+	width: 5.5%;
+	padding: 0
+}
+
+#sidebar {
+	width: 16%;
+	background-color: #515865;
+	color: #FFF;
+	position: fixed;
+	top: 5rem;
+	height: 100%;
+	transition: width 1s ease;
+	padding: 0;
+	margin: 0;
+	overflow: auto;
+	border-right: 0.1rem solid #15cadb;
+	border-top: 0.1rem solid #15cadb;
+}
+
+.sidebar-ele {
+	display: flex;
+	flex-wrap: nowrap;
+	padding: 1rem 1.6rem;
+	margin: 0;
+	max-height: 5.2rem;
+    overflow: hidden;
+    border-bottom: 0.1rem solid #586373;
+    font-size: 1.3rem;
+    transition: all .3s ease;
+    cursor: pointer;
+}
+
+.sidebar-ele:hover,
+.sidebar-ele.active {
+	background-color: #15cadb;
+}
+
+.sidebar-ele i {
+	display: inline-flex;
+	justify-content: center;
+	margin-right: 2rem;
+	margin-left: 1rem
+}
+
+.sidebar-ele i:before {
+    font-size: 2.9rem;
+}
+
+.sidebar-ele .link-text {
+	display: none;
+	overflow: hidden;
+	padding-top: .5rem;
+}
+
+/***********************************************************
+*********************** login page *************************
+***********************************************************/
+
+.new-add {
+	margin-top: 3.4rem;
+	width: 50%;
+	height: fit-content;
+}
+
+/***********************************************************
+********************** globale page ************************
+***********************************************************/
+.statique-section {
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+
+.filter-panel {
+	width: 100%;
+	margin-bottom: 2rem;
+	padding: 1rem 1.6rem;
+	border: .1rem solid #AAA;
+}
+
+.stq-panels {
+	width: 100%;
+    display: flex;
+    justify-content: space-between;
+    min-height: 14rem;
+}
+
+.stq-panel {
+    width: 23%;
+    padding: 2rem 3rem;
+    margin-bottom: 3rem;
+    color: #fff;
+    border-top: 0.2rem solid #515865;
+    transition: all .3s ease;
+    cursor: pointer;
+}
+
+.stq-panel.first-stq {
+	background-color: #10bdce;
+}
+
+.stq-panel.second-stq {
+	background-color: #d12010;
+}
+
+.stq-panel.therd-stq {
+	background-color: #8010d1;
+}
+
+.stq-panel.forth-stq {
+	background-color: #60d110;
+}
+
+.stq-panel p,
+.stq-panel span{
+	font-size: 1.6rem;
+}
+
+.stq-panel p {
+	font-weight: bold;
+	text-align: left;
+    position: relative;
+}
+
+.stq-panel p i {
+    position: absolute;
+    right: -5px;
+    top: -4px;
+}
+
+.stq-panel span {
+	text-align: center;
+    display: block;
+    margin-top: 1rem;
+}
+
+.stq-panel:hover {
+	transform: scale(1.04,1.04);
+}
+
+.tabel-holder {
+	padding: 2rem 2rem 3rem;
+}
+
+.add-member .fa:before{
+	color: #515865;
+}
+
+.add-member {
+	padding-bottom: 1rem;
+	display: flex;
+	justify-content: space-between;
+}
+
+.add-member .add-new-ele {
+	width: 30%;
+	cursor: pointer;
+}
+
+.add-new-ele:hover{
+	text-decoration: underline;
+}
+
+.add-new-ele:hover .fa:before{
+	color: #15cadb;
+}
+
+.add-member #search-in {
+	width: 65%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+#search-in .target,
+#search-in .column,
+#search-in .search-btn {
+	padding: .3rem 1rem !important;
+	font-size: 1.4rem;
+	font-weight: 300;
+	border: .1rem solid #AAA;
+}
+
+
+#search-in .target {
+	border-right: unset;
+}
+
+#search-in .search-btn {
+	margin: 0;
+	border: .1rem solid #2d3747;
+}
+
+#search-result {
+	display: none;
+	justify-content: center;
+}
+
+.pag-tab {
+	min-height: 52rem;
+}
+
+.table {
+	margin: 0 auto;
+    padding: 0;
+    width: 100%;
+}
+
+.table thead{
+	background-color: #515865;
+    color: #FFF;
+}
+
+tr th,
+tr td {
+	padding: 0.2rem;
+}
+
+table {
+	text-align: center;
+}
+
+table, th, td {
+	border: none;
+  	border-collapse: collapse;
+  	border-bottom: 0.2rem solid #515865;
+}
+
+th {
+	position: relative;
+	cursor: pointer;
+	transition: all .5s;
+	font-size: 1.3rem;
+}
+
+th:hover .fa:before{
+	color: #15cadb;
+}
+
+tr {
+	cursor: pointer;
+}
+
+tr:hover{
+	background-color: #15cadb;
+	color: #fff;
+}
+
+td {
+	font-size: 1.1rem;
+    color: #828282;
+    overflow: hidden;
+}
+
+/***********************************************************
+******************** show user panel ***********************
+***********************************************************/
+
+.pop-up {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-color: #000000c7;
+    z-index: 996;
+    top: 0;
+    left: 0;
+    display: none;
+}
+
+.pop-up .in-pop {
+    position: fixed;
+    top: 7rem;
+    left: 20%;
+    width: 60%;
+    height: auto;
+    max-height: 90vh;
+    padding: 2rem;
+    text-align: center;
+    background-color: #FFF;
+	overflow-y: auto;
+}
+
+.pop-up .in-pop #resault {
+	display: flex;
+}
+
+@media (min-width: 410px) and (max-width: 768px) {
+
+	.pop-up .in-pop {
+		left: 5%;
+	    width: 90%;
+	    padding: 1rem;
+	}
+
+}
+
+@media (max-width: 410px) {
+
+	.pop-up .in-pop {
+		left: 1%;
+	    width: 98%;
+	    padding: 0.5rem;
+	}
+
+}
+
+.pop-up .in-pop .fa-close:before {
+	position: absolute;
+    z-index: 10000;
+    right: 0.2rem;
+    top: 0.2rem;
+}
+
+.pop-up .in-pop .caption {
+	width: 35%;
+	overflow: hidden;
+    padding: 1rem;
+    margin-top: -2.8rem;
+    background-color: #FFF;
+    border-top: 0.3rem solid #15cadb;
+}
+
+.pop-up .in-pop .caption .important-info {
+	margin-top: 0.5rem;
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: #504d4d;
+}
+
+.in-pop ul li {
+	display: flex;
+	position: relative;
+	width: 100%;
+    padding: 1rem 0.5rem 0.5rem;
+	border-bottom: 0.1rem solid #e8e8e8;
+	color: #504d4d;
+	font-size: 1.6rem
+}
+
+.in-pop .caption .important-info .user-name {
+	display: block;
+    padding: 0 0.5rem;
+    font-size: 2rem;
+    font-weight: 500;
+    text-align: center;
+    border-bottom: 0.1rem solid #e8e8e8;
+}
+
+.in-pop .all-user-info {
+	width: 70%;
+    text-align: left;
+    padding: 0.2rem 1.2rem 1.2rem;
+    background-color: #FFF;
+    margin-top: -2.8rem;
+    margin-left: 2rem;
+    border-top: 0.3rem solid #15cadb;
+}
+
+.in-pop .all-cat-info {
+	width: 100%;
+    text-align: left;
+    padding: 0.2rem 1.2rem 1.2rem;
+    background-color: #FFF;
+    margin-top: -2.8rem;
+}
+
+.in-pop ul .more {
+	cursor: pointer;
+}
+
+.in-pop ul li .title {
+	font-weight: bold;
+    margin-right: 2.5rem;
+}
+
+.in-pop ul li .title.t-right {
+	padding-left: 6rem;
+}
+
+.in-pop ul li .fa:before{
+	position: absolute;
+	top: 0.8rem !important;
+    right: 1rem !important;
+}
+
+.in-pop #detaile,
+.in-pop #orders{
+	display: none;
+	width: 100%;
+}
+
+.in-pop #detaile li,
+.in-pop #orders li{
+	justify-content: space-between;
+	font-size: 1.2rem;
+	transition: all 0.3s ease;
+}
+
+.in-pop #detaile li:first-of-type,
+.in-pop #detaile li:hover, 
+.in-pop #orders li:first-of-type{
+	background-color: #15cadb;
+}
+
+.in-pop #detaile li span,
+{
+	width: 20%;
+	text-align: center;
+}
+
+.in-pop #detaile li span:first-of-type{
+	width: 40%;
+}
+
+#show-his-orders {
+	display: block;
+	width: 100%
+}
+
+.in-pop #orders {
+	width: 100%;
+} 
+
+.in-pop #orders li span{
+	width: 16%;
+	text-align: center;
+}
+
+.in-pop #orders li span:first-of-type{
+	width: 10%;
+}
+
+/***********************************************************
+****************** show elelment panel *********************
+***********************************************************/
+.add-form {display: none;}
+.signup-side {
+	padding: 2rem;
+    width: 100%;
+    margin-bottom: 2rem;
+    display: flex;
+	justify-content: flex-start;
+	flex-wrap: wrap;
+}
+.signup-side .left-side ,.signup-side .right-side {width: 50%}
+.signup-side .right-side {padding-left: 2rem}
+
+/***********************************************************
+******************** paggination panel *********************
+***********************************************************/
+.paggination {
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	margin-top: 1.5rem;
+}
+.paggination .dst,
+.paggination .dst-page{
+	display: block
+	width: 3rem;
+	height: 3rem;
+	padding: 0 1.5rem;
+	text-align: center;
+	border: .1rem solid #AAA;
+	cursor: pointer;
+}
+.paggination .dst-page .fa:before,.paggination .dst-page{color: #555;}
+.paggination .dst-page:hover,.paggination .current,.paggination .dst:hover{background-color: #15cadb}

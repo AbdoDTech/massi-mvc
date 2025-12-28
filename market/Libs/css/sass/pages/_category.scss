@@ -1,0 +1,109 @@
+.categories {
+	align-items: flex-start;
+	position: relative;
+	.filter-bar {
+		display: none;
+		min-height: 78vh;
+		padding: 1rem 2rem;
+		margin-top: 2rem;
+		background-color: #eeeeee;
+		@media #{$maxSm}{
+			width: 100%;
+			height: 60vh;
+			overflow-y: auto;
+			position: absolute;
+			z-index: 99;
+			top: 6rem;
+			left: 0;
+		}
+		@media #{$intMd}{
+			width: 28%;
+			display: block;
+		}
+		@media #{$minLg}{
+			width: 20%;
+			display: block;
+		}
+		ul {
+			margin-bottom: 2rem;
+			padding-bottom: .5rem;
+			border-bottom: .1rem solid $darkBorder;
+			&:last-of-type {
+				border-bottom: none;
+			}
+			@media #{$maxSm} {
+				margin-bottom: 4rem;
+			}
+			h3 {
+				margin: 0 0 1rem;
+			}
+			li {
+				margin: 0 1rem .5rem;
+				@media #{$maxSm}{
+					display: inline-block;
+					margin-right: 2rem;
+				}
+				input {
+				}
+			}
+		}
+	}
+	.resault-wraper {
+		width: 100%;
+		@media #{$intMd}{
+			width: 70%;
+		}
+		@media #{$minLg}{
+			width: 78%;
+		}
+		.filters {
+			margin: 2rem 0;
+			min-height: 10rem;
+			align-items: flex-start;
+			flex-wrap: wrap;
+			.show-filter-bar {
+				display: none;
+				background-color: $mainColor;
+				color: $partnerColor;
+				@media #{$maxSm}{
+					display: inline-block;
+				}
+			}
+			span{
+				padding: 1rem;
+				margin-right: 1rem;
+				margin-bottom: 1rem;
+				background-color: #eeeeee;
+				@include prefixer(transition, background-color .3s ease-in-out, webkit moz ms o);
+				cursor: pointer;
+				&:hover {
+					background-color: #dedede;
+				}
+			}
+		}
+	}
+	.paggination {
+		width: 100%;
+		align-items: center;
+		margin-top: 1rem;
+		.dst-page {
+			padding: 1rem;
+			background-color: #eee;
+			@include prefixer(transition, background-color .3s ease-in-out, webkit moz ms o);
+			cursor: pointer;
+			&:hover {
+				background-color: #dedede;
+			}
+		}
+		.current {
+			background-color: $darkerColor;
+			color: $partnerColor;
+			&:hover {
+				background-color: $mainColor;
+			}
+		}
+		.numbers {
+			margin: 0 .3rem;
+		}
+	}
+}

@@ -1,0 +1,40 @@
+/***********************************************************
+********************** search page *************************
+***********************************************************/
+
+.search {
+	width: 100%;
+    min-height: 45.9rem;
+    padding: 2rem;
+}
+
+.search .filter-panel {
+	display: block;
+	width: 98%;
+	margin: 0 1% 1rem;
+}
+
+.search .search-header {
+	text-align: left !important;
+	width: 98%;
+    margin: 0 1% 2rem;
+	padding: 1rem 2rem;
+	border-top: 0.2rem solid #5db139;
+}
+
+.search-header .header-target {
+	color: #555;
+	font-style: italic;
+	font-weight: 500;
+}
+
+.search .fetch-result {
+	display: block;
+	width: 100%;
+}
+
+.fetch-result .all-products {
+	display: flex;
+	flex-wrap: wrap;
+	width: 100%;
+}
